@@ -6,7 +6,7 @@ export const CONTACT_EMAIL = 'ashiatabdulkadir@gmail.com'
 export const SOCIAL_LINKS = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ashiat-abdulkadir' },
   { label: 'GitHub', href: 'https://github.com/asiyyah' },
-  { label: 'Dribbble', href: 'https://dribbble.com/abimbola_bh' },
+  { label: 'Dribbble', href: 'https://dribbble.com/asiyyah' },
   { label: 'Behance', href: 'https://www.behance.net/ashiatabdulkadir/' },
   { label: 'X', href: 'https://x.com/asiyyah_uiux' },
 ] as const
